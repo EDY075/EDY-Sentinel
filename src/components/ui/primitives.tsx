@@ -1,5 +1,5 @@
 import { useEffect, useId, useRef } from 'react'
-import type { ButtonHTMLAttributes, HTMLAttributes, ReactNode } from 'react'
+import type { ButtonHTMLAttributes, ReactNode } from 'react'
 import { X } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 
@@ -97,14 +97,4 @@ export function Drawer({ open, title, children, onClose, wide = false }: { open:
 export function Tooltip({ label, children }: { label: string; children: ReactNode }) {
   const tooltipId = useId()
   return <span className="tooltip" aria-describedby={tooltipId}>{children}<span id={tooltipId} className="tooltip__content" role="tooltip">{label}</span></span>
-}
-
-export function Sparkline({ points, ...props }: { points: number[] } & HTMLAttributes<SVGElement>) {
-  const { t } = useTranslation('common')
-  if (points.length < 2) return null
-  const max = Math.max(...points)
-  const min = Math.min(...points)
-  const range = Math.max(max - min, 1)
-  const path = points.map((point, index) => `${(index / (points.length - 1)) * 100},${32 - ((point - min) / range) * 28}`).join(' ')
-  return <svg viewBox="0 0 100 36" role="img" aria-label={t('accessibility.metricTrend')} {...props}><polyline points={path} fill="none" stroke="currentColor" strokeWidth="2" vectorEffect="non-scaling-stroke" /></svg>
 }
