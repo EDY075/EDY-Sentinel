@@ -22,6 +22,8 @@ EDY Sentinel is a local-first Windows endpoint intelligence application. It brin
 telemetry, behavioral context, explainable detections, software vulnerability intelligence, and
 an auditable Security Score into one focused desktop workspace.
 
+> **A postura do seu Windows em um app: telemetria contínua, detecções explicáveis e Security Score — instale e use.**
+
 <p align="center">
   <a href="https://github.com/EDY075/EDY-Sentinel/releases/latest"><strong>Download EDY Sentinel for Windows →</strong></a>
 </p>
@@ -29,6 +31,16 @@ an auditable Security Score into one focused desktop workspace.
 > **Recommended:** [EDY-Sentinel-1.0.0-Setup-x64.exe](https://github.com/EDY075/EDY-Sentinel/releases/download/v1.0.0/EDY-Sentinel-1.0.0-Setup-x64.exe)
 > for most users. The current v1.0.0 binaries are an **UNSIGNED BUILD**; Windows may display an
 > unknown-publisher warning. Verify the published SHA-256 checksums before running a download.
+
+## EDY security ecosystem — onde este projeto se encaixa
+
+| Projeto | Pergunta que responde | Onde atua | Contínuo ou sob demanda? | Saída principal |
+| --- | --- | --- | --- | --- |
+| **EDY SIEM** | O que exige atenção agora, quem é o dono, qual o próximo passo? | Centro do SOC (servidor local) | Contínuo | Decision Queue, investigação, caso |
+| **EDY Shield** | Algum arquivo crítico mudou? | Endpoint (Windows/Linux/macOS) | Contínuo | Alerta de integridade + evento para o SIEM |
+| **EDY Sentinel** | Como está a postura deste host Windows? | Desktop Windows | Contínuo | Security Score explicável + detecções |
+| **EDY VERDICT** | Este alvo (repo, arquivo, app, URL) é confiável? | Bancada Windows, alvo autorizado | Sob demanda | Veredicto com cobertura e proveniência |
+| **EDY RECON** | O que existe sobre este alvo fora da nossa rede? | Externo (OSINT) | Sob demanda | Relatório de reconhecimento autorizado |
 
 ## Video presentation
 
