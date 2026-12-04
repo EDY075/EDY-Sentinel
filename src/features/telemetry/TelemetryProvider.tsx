@@ -162,4 +162,3 @@ export function useTelemetry() {
   return context
 }
 
-export const telemetryIntervals = { live: LIVE_INTERVAL_MS, system: SYSTEM_INTERVAL_MS }
