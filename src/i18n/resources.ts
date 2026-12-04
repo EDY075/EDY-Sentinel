@@ -40,7 +40,6 @@ export const namespaces = [
   'connections', 'services', 'baseline', 'telemetry', 'events', 'detections',
   'rules', 'score', 'security', 'inventory', 'vulnerabilities',
 ] as const
-export type TranslationNamespace = (typeof namespaces)[number]
 
 export const resources = {
   en: {
